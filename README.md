@@ -37,6 +37,8 @@ Install the pre-packaged extension directly inside Aseprite (**v1.3+** recommend
 ## Getting Started (Web Studio)
 
 ```bash
+git clone https://github.com/Pariruram/Plant-Wave.git
+cd Plant-Wave
 npm install
 npm run dev
 ```

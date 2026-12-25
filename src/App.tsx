@@ -4,7 +4,7 @@
  */
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Download } from 'lucide-react';
+import { Download, Github } from 'lucide-react';
 import { BreakdownView } from './components/BreakdownView';
 import { CanvasStage } from './components/CanvasStage';
 import { ControlsPanel } from './components/ControlsPanel';
@@ -338,7 +338,17 @@ export default function App() {
           })}
         </nav>
 
-        <div className="flex items-center shrink-0">
+        <div className="flex items-center gap-2.5 shrink-0">
+          <a
+            href="https://github.com/Pariruram/Plant-Wave"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub repository"
+            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium text-[#94a3b8] hover:text-[#f1f5f9] bg-[#16191e] border border-[#262b34] hover:border-[#3a4250] transition-colors whitespace-nowrap shrink-0"
+          >
+            <Github className="w-3.5 h-3.5" />
+            GitHub
+          </a>
           <button
             type="button"
             onClick={handleQuickDownloadPlugin}
@@ -424,7 +434,15 @@ export default function App() {
 
       <footer className="px-6 py-3 border-t border-[#1e232b] text-xs text-[#64748b] flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
         <span>
-          PlantWave · Thanks to{' '}
+          <a
+            href="https://github.com/Pariruram/Plant-Wave"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#94a3b8] underline underline-offset-2 hover:text-[#38b27c] transition-colors"
+          >
+            PlantWave on GitHub
+          </a>{' '}
+          · Thanks to{' '}
           <a
             href="https://www.youtube.com/shorts/o4MWD0Hc80M"
             target="_blank"
