@@ -1,0 +1,6 @@
+{
+  "name": "PlantWave",
+  "description": "Multi-layer 3px wave animation studio and automatic script generator for Aseprite (Lua), Python, and Godot 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
